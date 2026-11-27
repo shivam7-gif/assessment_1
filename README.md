@@ -1,4 +1,4 @@
-# ASVA INDIA LLP — Kitchen Chimneys Web Application
+# ASVA INDIA LLP — Kitchen Chimneys Web Application 
 
 A responsive React + Vite storefront and brand showcase for **ASVA INDIA LLP**, a kitchen chimney brand offering filterless, dual-baffle, BLDC, island, and slanted kitchen chimneys.
 
