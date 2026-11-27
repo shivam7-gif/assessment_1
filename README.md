@@ -77,9 +77,3 @@ npm run build
 # Run ESLint
 npm run lint
 ```
-
-## Configuration Notes (`TODO`)
-
-- **WhatsApp Business Number:** Update `WHATSAPP_NUMBER` in `src/pages/ProductDetail.jsx`, `src/pages/Checkout.jsx`, `src/pages/Contact.jsx`, and `src/components/Footer.jsx` before launch.
-- **Contact Details & FAQ:** Update the `CONTACT` object and `FAQS` placeholder answers in `src/pages/Contact.jsx`.
-- **Product Photography:** Replace stock placeholder URLs in `HeroSection.jsx`, `Products.jsx`, `ProductDetail.jsx`, `WhyAsva.jsx`, `CustomChimneysHero.jsx`, and `About.jsx` (or populate `image` / `images` in `src/data/main_data.json`) with studio photography.
