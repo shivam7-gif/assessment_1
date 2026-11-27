@@ -1,0 +1,137 @@
+.custom-chimneys-hero {
+  width: 100%;
+  background: #fafaf9;
+  padding: 88px 24px 96px;
+  box-sizing: border-box;
+  border-top: 1px solid #e7e5e4;
+}
+
+.custom-chimneys-hero__header {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.custom-chimneys-hero__label {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #78716c;
+  margin-bottom: 10px;
+}
+
+.custom-chimneys-hero__title {
+  margin: 0 0 12px;
+  font-family: var(--heading);
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #1c1917;
+}
+
+.custom-chimneys-hero__subtitle {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #57534e;
+}
+
+.custom-chimneys-hero__grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.custom-chimneys-hero__item {
+  width: 100%;
+  min-width: 0;
+}
+
+.custom-chimneys-front-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 20px 18px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+  text-align: left;
+  color: #ffffff;
+}
+
+.custom-chimneys-front-overlay span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+
+.custom-chimneys-front-overlay h3 {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.custom-chimneys-back {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 24px;
+  background: #1c1917;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  gap: 12px;
+}
+
+.custom-chimneys-back h3 {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.custom-chimneys-back p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.custom-chimneys-back__link {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #000000;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+  .custom-chimneys-hero__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .custom-chimneys-hero {
+    padding: 64px 16px 72px;
+  }
+
+  .custom-chimneys-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+

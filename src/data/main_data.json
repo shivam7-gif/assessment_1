@@ -1,0 +1,289 @@
+{
+    "products": [
+        {
+            "id": "asva-crv-02",
+            "name": "ASVA Curve 2",
+            "modelCode": "ASVA-CRV-02",
+            "category": "Kitchen Chimney",
+            "description": "Modern filterless kitchen chimney with motion sensor technology and powerful suction.",
+            "specifications": {
+                "suctionCapacity": "1400 m³/h",
+                "motorPower": "200W",
+                "noiseLevel": "<54 dB",
+                "controlType": "Motion Sensor",
+                "filterType": "Filterless",
+                "availableSizes": [
+                    "60 cm",
+                    "75 cm",
+                    "90 cm"
+                ]
+            },
+            "features": [
+                "High suction capacity",
+                "Motion sensor control",
+                "Filterless technology",
+                "Low noise operation"
+            ],
+            "pricing": [
+                {
+                    "size": "60 cm",
+                    "price": 56.5,
+                    "currency": "USD"
+                },
+                {
+                    "size": "75 cm",
+                    "price": 59,
+                    "currency": "USD"
+                },
+                {
+                    "size": "90 cm",
+                    "price": 61.5,
+                    "currency": "USD"
+                }
+            ],
+            "image": null,
+            "status": "active"
+        },
+        {
+            "id": "asva-pyr-01",
+            "name": "ASVA Pyramid 1",
+            "modelCode": "ASVA-PYR-01",
+            "category": "Kitchen Chimney",
+            "description": "Efficient pyramid-style kitchen chimney featuring push-button controls and dual baffle filters.",
+            "specifications": {
+                "suctionCapacity": "1400 m³/h",
+                "motorPower": "200W",
+                "noiseLevel": "<54 dB",
+                "controlType": "3-Speed Push Button",
+                "filterType": "2 Baffle Filters",
+                "availableSizes": [
+                    "60 cm",
+                    "75 cm",
+                    "90 cm"
+                ]
+            },
+            "features": [
+                "High suction capacity",
+                "3-speed push-button control",
+                "Dual baffle filters",
+                "Reliable performance"
+            ],
+            "pricing": [
+                {
+                    "size": "60 cm",
+                    "price": 36.5,
+                    "currency": "USD"
+                },
+                {
+                    "size": "75 cm",
+                    "price": 39,
+                    "currency": "USD"
+                },
+                {
+                    "size": "90 cm",
+                    "price": 41.5,
+                    "currency": "USD"
+                }
+            ],
+            "image": null,
+            "status": "active"
+        },
+        {
+            "id": "asva-bldc-crv1",
+            "name": "ASVA BLDC Curve 1",
+            "modelCode": "ASVA-BLDC-CRV1",
+            "category": "Kitchen Chimney",
+            "description": "Advanced BLDC kitchen chimney with powerful suction, motion sensor control and durable metal construction.",
+            "specifications": {
+                "suctionCapacity": "1800 m³/h",
+                "motorPower": "130W",
+                "noiseLevel": "<57 dB",
+                "controlType": "Motion Sensor",
+                "filterType": "Filterless",
+                "construction": [
+                    "Metal Blower",
+                    "Metal Housing"
+                ],
+                "availableSizes": [
+                    "60 cm",
+                    "75 cm",
+                    "90 cm"
+                ]
+            },
+            "features": [
+                "1800 m³/h high suction capacity",
+                "BLDC motor technology",
+                "Motion sensor control",
+                "Filterless technology",
+                "Metal blower and housing"
+            ],
+            "pricing": [
+                {
+                    "size": "60 cm",
+                    "price": 56.5,
+                    "currency": "USD"
+                },
+                {
+                    "size": "75 cm",
+                    "price": 60,
+                    "currency": "USD"
+                },
+                {
+                    "size": "90 cm",
+                    "price": 64,
+                    "currency": "USD"
+                }
+            ],
+            "image": null,
+            "status": "active"
+        },
+        {
+            "id": "asva-isl-01",
+            "name": "ASVA Island Hood 1",
+            "modelCode": "ASVA-ISL-01",
+            "category": "Kitchen Chimney",
+            "description": "Ceiling-mounted island kitchen chimney with 360-degree suction, motion sensor control, and low-noise operation.",
+            "specifications": {
+                "suctionCapacity": "1600 m³/h",
+                "motorPower": "180W",
+                "noiseLevel": "<55 dB",
+                "controlType": "Touch + Motion Sensor",
+                "filterType": "Filterless",
+                "availableSizes": [
+                    "60 cm",
+                    "75 cm",
+                    "90 cm"
+                ]
+            },
+            "features": [
+                "Ceiling-mounted island design",
+                "1600 m³/h suction capacity",
+                "Touch and motion sensor control",
+                "Filterless technology"
+            ],
+            "pricing": [
+                {
+                    "size": "60 cm",
+                    "price": 68,
+                    "currency": "USD"
+                },
+                {
+                    "size": "75 cm",
+                    "price": 72,
+                    "currency": "USD"
+                },
+                {
+                    "size": "90 cm",
+                    "price": 76,
+                    "currency": "USD"
+                }
+            ],
+            "image": null,
+            "status": "active"
+        },
+        {
+            "id": "asva-slt-01",
+            "name": "ASVA Slant Pro 1",
+            "modelCode": "ASVA-SLT-01",
+            "category": "Kitchen Chimney",
+            "description": "Angled glass-front kitchen chimney engineered for clear headroom, quiet suction, and effortless filterless maintenance.",
+            "specifications": {
+                "suctionCapacity": "1500 m³/h",
+                "motorPower": "150W",
+                "noiseLevel": "<53 dB",
+                "controlType": "Motion Sensor",
+                "filterType": "Filterless",
+                "availableSizes": [
+                    "60 cm",
+                    "75 cm",
+                    "90 cm"
+                ]
+            },
+            "features": [
+                "Slanted tempered glass hood",
+                "1500 m³/h suction capacity",
+                "Ultra-quiet <53 dB operation",
+                "Filterless oil collector"
+            ],
+            "pricing": [
+                {
+                    "size": "60 cm",
+                    "price": 62,
+                    "currency": "USD"
+                },
+                {
+                    "size": "75 cm",
+                    "price": 65.5,
+                    "currency": "USD"
+                },
+                {
+                    "size": "90 cm",
+                    "price": 69,
+                    "currency": "USD"
+                }
+            ],
+            "image": null,
+            "status": "active"
+        },
+        {
+            "id": "asva-bldc-pyr2",
+            "name": "ASVA BLDC Pyramid 2",
+            "modelCode": "ASVA-BLDC-PYR2",
+            "category": "Kitchen Chimney",
+            "description": "BLDC-powered pyramid kitchen chimney combining dual baffle filtration, metal housing, and 1750 m³/h suction.",
+            "specifications": {
+                "suctionCapacity": "1750 m³/h",
+                "motorPower": "140W",
+                "noiseLevel": "<55 dB",
+                "controlType": "Motion Sensor",
+                "filterType": "2 Baffle Filters",
+                "construction": [
+                    "Metal Blower",
+                    "Metal Housing"
+                ],
+                "availableSizes": [
+                    "60 cm",
+                    "75 cm",
+                    "90 cm"
+                ]
+            },
+            "features": [
+                "1750 m³/h high suction capacity",
+                "BLDC motor technology",
+                "Dual baffle filters",
+                "Metal blower and housing"
+            ],
+            "pricing": [
+                {
+                    "size": "60 cm",
+                    "price": 52,
+                    "currency": "USD"
+                },
+                {
+                    "size": "75 cm",
+                    "price": 55.5,
+                    "currency": "USD"
+                },
+                {
+                    "size": "90 cm",
+                    "price": 59,
+                    "currency": "USD"
+                }
+            ],
+            "image": null,
+            "status": "active"
+        }
+    ],
+    "metadata": {
+        "brand": "ASVA",
+        "currency": "USD",
+        "currencySymbol": "$",
+        "totalProducts": 6,
+        "availableSizes": [
+            "60 cm",
+            "75 cm",
+            "90 cm"
+        ],
+        "dataType": "Demo Product Catalog"
+    }
+}
